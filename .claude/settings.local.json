@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\SKTelecom\\\\Documents\\\\dashboard_0515\\\\src\" -Recurse -File | Select-Object @{N='Path';E={$_.FullName.Replace\\('C:\\\\Users\\\\SKTelecom\\\\Documents\\\\dashboard_0515\\\\src\\\\',''\\)}} | Format-Table -AutoSize)",
+      "WebFetch(domain:www.tworld.co.kr)",
+      "Bash(gh --version)",
+      "Bash(git --version)",
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\SKTelecom\\\\Documents\\\\dashboard_0515\")",
+      "Bash(Select-Object Name, LastWriteTime)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git branch *)",
+      "Bash(git remote *)"
+    ]
+  }
+}
